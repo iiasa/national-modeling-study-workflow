@@ -1,3 +1,8 @@
+# Use this scenario for trial submissions to test the submission workflow.
+- Test-*:
+    description: Test scenario
+
+# Phase 2 scenarios follow the protocol: https://doi.org/10.5281/zenodo.24100965
 - NMSF2-BAU:
     tier: 1
     description: >-
