@@ -1,4 +1,5 @@
 # Use this scenario for trial submissions to test the submission workflow.
+# The wildcard `*` can be replaced by any string, so you could use `Test-BAU` for a trial submission
 - Test-*:
     description: Test scenario
 
