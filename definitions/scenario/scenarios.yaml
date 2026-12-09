@@ -1,3 +1,173 @@
-# Please add a NMFS-Phase-prefix when defining scenario names
-- Test-*:
-    description: Test scenario
+- NMSF2-BAU:
+    tier: 1
+    description: >-
+      Also known as baseline/business as usual scenario. This scenario assumes
+      policies or measures implemented before 2015. Baseline scenarios are not
+      intended to be predictions of the future, but rather counterfactual
+      constructions that can serve to highlight the level of emissions that
+      would occur without further policy effort. This also includes the standard
+      GHG projections 'without measures' (WOM).
+- NMSF2-CPS:
+    tier: 1
+    description: >-
+      Current policies are defined as currently implemented policies adopted by
+      governments (through legislation) or non-binding targets backed by
+      effective policy instruments and planned policies in the pipeline to be
+      adopted. The current policies include on-going climate, energy, economic
+      and sectoral policies that impact not only the emissions but also primary
+      energy demand of the system, and final energy consumption of enduse
+      sectors. The current policies scenario describes emission projections
+      for the near-term period until 2030/2035/2040. This also includes the
+      standard GHG projections 'with existing measures' (WEM).
+- NMSF2-NDC1:
+    tier: 1
+    description: >-
+      National Determined Contribution Scenarios (NDC) Scenario is defined as
+      planned (climate, energy, economic and sectoral) policies that are yet to
+      implement to achieve NDCs by 2020.
+- NMSF2-NDC2:
+    tier: 1
+    description: >-
+      National Determined Contribution Scenarios (NDC) Scenario is defined as
+      planned (climate, energy, economic and sectoral) policies that are yet to
+      implement to achieve NDCs by 2030.
+- NMSF2-NDC3:
+    tier: 1
+    description: >-
+      National Determined Contribution Scenarios (NDC) Scenario is defined as
+      planned (climate, energy, economic and sectoral) policies that are yet to
+      implement to achieve NDCs by 2040.
+- NMSF2-LTS:
+    tier: 1
+    description: >-
+      Each country's modelling team can submit their version/s of their
+      long-term strategy. The LTS scenario captured the planned policies,
+      ratcheted implemented policies in addition to policies mentioned in each
+      country's Long-Term Strategies (LTS) documents. Scenarios following
+      current policy trends until a certain year before transitioning to more
+      ambitious climate targets (2C and 1.5C). This could include early actions,
+      delayed actions, and/or high-overshoot pathways. The country may not
+      necessarily reach net zero under this scenario. This also includes the
+      standard GHG projections 'with additional measures' (WAM).
+- NMSF2-LTS-early:
+    tier: 1
+    description: >-
+      The LTS scenario assumes immediate, gradual, and predictable emission
+      reductions aligned with long-term climate targets, lowering transition
+      shocks and avoiding extreme reliance on speculative negative emissions.
+      The country may not necessarily reach net zero under this scenario. Here,
+      the peaking year will be early, like 2025, 2030. The graph will be concave
+      as the transition is quick at first, then slows down (α is less than 1).
+      It may not necessarily reach net-zero.
+- NMSF2-LTS-delay:
+    tier: 1
+    description: >-
+      The LTS scenario assumes postponing stringent mitigation policies
+      near-term, requiring sharp, disruptive, and costly emission cuts later
+      relying on technologies such as CDR. The country may not necessarily reach
+      net zero under this scenario. Here, the peaking year will be delayed or
+      late, like 2035, 2040, 2045. The graph will be convex; the transition is
+      slow and becomes faster (α is greater than 1). It may not necessarily
+      reach net-zero.
+- NMSF2-NZS:
+    tier: 1
+    description: >-
+      Each country's modelling team can submit their version of how the
+      country will reach its Net-Zero target. The NZ scenario could capture the
+      planned policies, ratcheted implemented policies in addition to policies
+      mentioned in each country's Long-Term Strategies (LTS) and/or Net Zero
+      plans.
+- NMSF2-NZS-early:
+    tier: 1
+    description: >-
+      The NZS scenario assumes immediate, gradual, and predictable emission
+      reductions aligned with long-term climate targets, lowering transition
+      shocks, and avoiding extreme reliance on speculative negative emissions.
+      The country may reach net zero under this scenario. Here, the peaking year
+      will be early, like 2025, 2030. The graph will be concave as the
+      transition is quick at first, then slows down towards net-zero (α is less
+      than 1).
+- NMSF2-NZS-delay:
+    tier: 1
+    description: >-
+      The NZS scenario assumes postponing stringent mitigation policies
+      near-term, requiring sharp, disruptive, and costly emission cuts later
+      relying on technologies such as CDR. The country may reach net zero under
+      this scenario. Here, the peaking year will be delayed or late, like 2035,
+      2040, 2045. The graph will be convex; the transition is slow and becomes
+      faster towards net-zero (α is greater than 1).
+- NMSF2-NZS-Elec:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on shifting to electrification across all sectors
+      (transport, industry, buildings, agriculture). The scenario assumes
+      maximum possible increase in the electricity share across sectors based
+      on national circumstances (macro-economic structure, markets, technology
+      readiness level in the country). For example, based on national
+      circumstances, the share of electricity demand in final energy is more
+      than +10% relative to NMSF2-NZS or 80% in 2050.
+- NMSF2-NZS-Ren:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on renewables, which includes solar, wind,
+      biomass and hydro. The scenario assumes maximum possible increase in the
+      electricity share across sectors based on national circumstances
+      (macro-economic structure, markets, technology readiness level in the
+      country). For example, based on national circumstances, the share of
+      renewables in the electricity generation mix is +20% relative to
+      NMSF2-NZS or 100% in 2050.
+- NMSF2-NZS-CCS:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on low-carbon, which includes fossil fuel with
+      CCS Excluding BECCS and DACCS. The scenario assumes maximum possible
+      increaiors based on national circumstances (macro-economic structure,
+      markets, technology readiness level in the country). For example, based
+      on national circumstances, based on national circumstances, the CCS volume
+      in 2050 is two-fold as NMSFG2-NZS.
+- NMSF2-NZS-Nuc:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on nuclear being used as an alternative to
+      fossil fuels as baseload fuel. The scenario will have a high nuclear share
+      in installed capacity. For example, the nuclear capacity in 2050 is
+      two-folds of NMSF2-NZS.
+- NMSF2-NZS-H2:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on shifting to hydrogen and synthetic fuels.
+      The scenario assumes maximum possible increase in the hydrogen share
+      across sectors based on national circumstances (macro-economic
+      structure, markets, technology readiness level in the country). For
+      example, based on national circumstances, the share of hydrogen and
+      synthetic fuels in total final energy increases by 5-10% in 2050 due to a
+      decrease in production costs.
+- NMSF2-NZS-TechCDR:
+    tier: 2
+    description: >-
+      The NZS scenario focuses on CDR technologies (DACCS, BECCS, afforestation,
+      enhanced weathering, biochar, soil organic carbon, DOCCS, etc.). The
+      scenario assumes maximum possible increase in the CDR based on national
+      circumstances (macro-economic structure, markets, technology readiness
+      level in the country). For example, based on national circumstances, the
+      CDR volume in 2050 is two-fold as NMSF2-NZS.
+- NMSF2-NZS-SD:
+    tier: 3
+    description: >-
+      This scenario includes sustainable development pathways (SD) that are not
+      considered in the above scenarios.
+- NMSF2-NZS-LD:
+    tier: 3
+    description: >-
+      This scenario includes low-demand (LD) scenarios that are not considered
+      in the above scenarios.
+- NMSF2-NZS-DDP:
+    tier: 3
+    description: >-
+      This scenario includes deep decarbonization (DDP) scenarios that are not
+      considered in the above scenarios.
+- NMSF2-NZS-Oth:
+    tier: 3
+    description: >-
+      This scenario includes other (Oth) aspects that are not considered in the
+      above scenarios.
